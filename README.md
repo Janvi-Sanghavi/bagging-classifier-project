@@ -1,4 +1,5 @@
 Bagging Classifier on Iris Dataset
+
 📌 Project Overview
 
 This project implements a Bagging Classifier using the famous Iris dataset to improve classification performance. It also compares the results with a basic Decision Tree Classifier to demonstrate how ensemble learning enhances model stability and accuracy.
